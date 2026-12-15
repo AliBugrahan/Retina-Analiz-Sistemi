@@ -24,6 +24,19 @@ Retinopati modelinin kararı Grad-CAM ile görselleştirilir; üç model bir Gra
 - Damar modelinde (20 etiketli görüntü) ayrı test seti yoktur; sonuç 4 doğrulama görüntüsüne dayanır.
 - Klasik Frangi filtresi aynı görüntülerde Dice 0.617 verdi (U-Net: 0.801).
 
+## Rapor ve sunum
+
+- [Retina_Analiz_Sistemi_Rapor.pdf](Retina_Analiz_Sistemi_Rapor.pdf) — teknik rapor
+- [Retina_Analiz_Sistemi_Sunum.pdf](Retina_Analiz_Sistemi_Sunum.pdf) — sunum
+
+## Ekip
+
+| Ad Soyad | Öğrenci no | Görev |
+| --- | --- | --- |
+| Ali Buğrahan İpek | 24120205025 | Kodlama: veri hazırlama, model eğitimleri, değerlendirme, demo |
+| Deniz Demirtaş | 24120205060 | Problem tanımı ve veri setleri araştırması |
+| Mustafa Berkay Çulha | 24120205058 | Sonuçların analizi, hata analizi ve sınırlılıklar |
+
 ## Klasör yapısı
 
 ```
