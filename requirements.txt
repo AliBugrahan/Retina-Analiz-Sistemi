@@ -1,0 +1,12 @@
+torch
+timm
+opencv-python
+numpy
+pillow
+scikit-learn
+scikit-image
+scipy
+pandas
+matplotlib
+kagglehub
+gradio
